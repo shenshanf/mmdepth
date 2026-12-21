@@ -1,5 +1,6 @@
 mmengine==0.10.5
 numpy~=2.0.2
+justpfm>=1.2.1
 setuptools==60.2.0
 mmcv==2.2.0
 opencv-python==4.10.0.84
